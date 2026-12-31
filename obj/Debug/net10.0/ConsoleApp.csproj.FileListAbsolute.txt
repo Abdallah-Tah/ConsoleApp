@@ -12,3 +12,4 @@
 /Users/amohamed/Documents/learning-vb-c#-tcp/Repos/ConsoleApp/obj/Debug/net10.0/ConsoleApp.pdb
 /Users/amohamed/Documents/learning-vb-c#-tcp/Repos/ConsoleApp/obj/Debug/net10.0/ConsoleApp.genruntimeconfig.cache
 /Users/amohamed/Documents/learning-vb-c#-tcp/Repos/ConsoleApp/obj/Debug/net10.0/ref/ConsoleApp.dll
+/Users/amohamed/Documents/learning-vb-c#-tcp/Repos/ConsoleApp/obj/Debug/net10.0/ConsoleApp.sourcelink.json
